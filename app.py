@@ -76,7 +76,7 @@ def _issue_response(result):
 @app.route("/", methods=["GET"])
 def home():
     # Serve the integrated single-file frontend from the project root.
-    return send_from_directory(BASE_DIR, "index.html")
+    return index.html
 
 
 @app.route("/issue", methods=["POST"])
